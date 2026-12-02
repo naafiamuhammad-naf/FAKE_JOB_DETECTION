@@ -18,4 +18,4 @@ Users can enter a job description, and the system predicts whether the posting i
 - `vectorizer.pkl`
 
 ## Live Demo
-[Click here to view the application](ADD_LINK_HERE)
+https://fakejobdetection-k8smkuel3f7zufnxsb95sg.streamlit.app/
