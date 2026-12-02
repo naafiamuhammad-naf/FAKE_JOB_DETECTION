@@ -12,8 +12,8 @@ st.set_page_config(
 
 
 # Load model
-model = joblib.load("model.pkl")
-vectorizer = joblib.load("vectorizer.pkl")
+model = joblib.load("Fake_Job_Detection/model.pkl")
+vectorizer = joblib.load("Fake_Job_Detection/vectorizer.pkl")
 
 
 # Header
